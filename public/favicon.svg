@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Organic, unique background shape -->
+  <path d="M6 12C6 6 12 4 16 4C20 4 26 6 26 12C26 24 16 28 16 28C16 28 6 24 6 12Z" fill="#181e32"/>
+  
+  <!-- Minimal Academic geometric accent -->
+  <rect x="12" y="10" width="8" height="2" rx="1" fill="#c5d8aa"/>
+  <rect x="12" y="14" width="8" height="8" rx="1" fill="#c5d8aa" fill-opacity="0.3"/>
+  
+  <!-- High-quality subtle glow -->
+  <circle cx="16" cy="12" r="10" stroke="#c5d8aa" stroke-width="0.5" stroke-dasharray="2 2" opacity="0.4"/>
+</svg>

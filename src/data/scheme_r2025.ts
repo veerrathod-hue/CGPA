@@ -1,0 +1,421 @@
+/**
+ * KJS Somaiya Institute of Technology - R2025 Scheme
+ * FY B.Tech Course Structure (Official Exam Scheme)
+ */
+
+export interface CourseScheme {
+    labTutCA: number;
+    IA: number;
+    MSE: number;
+    prOrProject: number;
+    theory: number;
+    total: number;
+    minEsePercent: number;
+    minTotalPercent: number;
+}
+
+export interface Course {
+    id: string;
+    code: string;
+    name: string;
+    category: 'BS' | 'ES' | 'HSS' | 'VAC' | 'PC';
+    credits: number;
+    scheme: CourseScheme;
+}
+
+// Semester 1 Courses (Official R2025 Scheme)
+const SEM_1_COURSES: Course[] = [
+    {
+        id: '316U06C101',
+        code: '316U06C101',
+        name: 'Applied Mathematics – I',
+        category: 'BS',
+        credits: 5,
+        scheme: {
+            labTutCA: 25,
+            IA: 20,
+            MSE: 30,
+            prOrProject: 0,
+            theory: 50,
+            total: 125,
+            minEsePercent: 35,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06C102',
+        code: '316U06C102',
+        name: 'Engineering Physics',
+        category: 'BS',
+        credits: 4,
+        scheme: {
+            labTutCA: 0,
+            IA: 20,
+            MSE: 30,
+            prOrProject: 0,
+            theory: 50,
+            total: 100,
+            minEsePercent: 35,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06C103',
+        code: '316U06C103',
+        name: 'Engineering Chemistry',
+        category: 'BS',
+        credits: 4,
+        scheme: {
+            labTutCA: 0,
+            IA: 20,
+            MSE: 30,
+            prOrProject: 0,
+            theory: 50,
+            total: 100,
+            minEsePercent: 35,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06C104',
+        code: '316U06C104',
+        name: 'Basic Electrical Engineering',
+        category: 'ES',
+        credits: 4,
+        scheme: {
+            labTutCA: 0,
+            IA: 20,
+            MSE: 30,
+            prOrProject: 0,
+            theory: 50,
+            total: 100,
+            minEsePercent: 35,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06C105',
+        code: '316U06C105',
+        name: 'Engineering Drawing',
+        category: 'ES',
+        credits: 4,
+        scheme: {
+            labTutCA: 0,
+            IA: 20,
+            MSE: 30,
+            prOrProject: 0,
+            theory: 50,
+            total: 100,
+            minEsePercent: 35,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06C106',
+        code: '316U06C106',
+        name: 'Biology for Engineers',
+        category: 'BS',
+        credits: 2,
+        scheme: {
+            labTutCA: 0,
+            IA: 50,
+            MSE: 0,
+            prOrProject: 0,
+            theory: 0,
+            total: 50,
+            minEsePercent: 0,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06C107',
+        code: '316U06C107',
+        name: 'Structured Programming Methodology',
+        category: 'ES',
+        credits: 4,
+        scheme: {
+            labTutCA: 50,
+            IA: 0,
+            MSE: 0,
+            prOrProject: 50,
+            theory: 0,
+            total: 100,
+            minEsePercent: 35,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06L101',
+        code: '316U06L101',
+        name: 'Applied Science Laboratory',
+        category: 'BS',
+        credits: 2,
+        scheme: {
+            labTutCA: 50,
+            IA: 0,
+            MSE: 0,
+            prOrProject: 0,
+            theory: 0,
+            total: 50,
+            minEsePercent: 0,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06L102',
+        code: '316U06L102',
+        name: 'Basic Electrical Engineering Laboratory',
+        category: 'ES',
+        credits: 2,
+        scheme: {
+            labTutCA: 50,
+            IA: 0,
+            MSE: 0,
+            prOrProject: 0,
+            theory: 0,
+            total: 50,
+            minEsePercent: 0,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06L103',
+        code: '316U06L103',
+        name: 'Engineering Drawing Laboratory',
+        category: 'ES',
+        credits: 2,
+        scheme: {
+            labTutCA: 50,
+            IA: 0,
+            MSE: 0,
+            prOrProject: 0,
+            theory: 0,
+            total: 50,
+            minEsePercent: 0,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06L104',
+        code: '316U06L104',
+        name: 'Maker Space Laboratory – I',
+        category: 'ES',
+        credits: 2,
+        scheme: {
+            labTutCA: 50,
+            IA: 0,
+            MSE: 0,
+            prOrProject: 0,
+            theory: 0,
+            total: 50,
+            minEsePercent: 0,
+            minTotalPercent: 45,
+        },
+    },
+];
+
+// Semester 2 Courses (Official R2025 Scheme)
+const SEM_2_COURSES: Course[] = [
+    {
+        id: '316U06C201',
+        code: '316U06C201',
+        name: 'Applied Mathematics – II',
+        category: 'BS',
+        credits: 5,
+        scheme: {
+            labTutCA: 25,
+            IA: 20,
+            MSE: 30,
+            prOrProject: 0,
+            theory: 50,
+            total: 125,
+            minEsePercent: 35,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06C202',
+        code: '316U06C202',
+        name: 'Program-Specific Science Course',
+        category: 'BS',
+        credits: 4,
+        scheme: {
+            labTutCA: 0,
+            IA: 20,
+            MSE: 30,
+            prOrProject: 0,
+            theory: 50,
+            total: 100,
+            minEsePercent: 35,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06C203',
+        code: '316U06C203',
+        name: 'Program-Specific Core Course',
+        category: 'ES',
+        credits: 4,
+        scheme: {
+            labTutCA: 0,
+            IA: 20,
+            MSE: 30,
+            prOrProject: 0,
+            theory: 50,
+            total: 100,
+            minEsePercent: 35,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06C204',
+        code: '316U06C204',
+        name: 'Environmental Science',
+        category: 'HSS',
+        credits: 4,
+        scheme: {
+            labTutCA: 50,
+            IA: 0,
+            MSE: 0,
+            prOrProject: 0,
+            theory: 50,
+            total: 100,
+            minEsePercent: 35,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06C205',
+        code: '316U06C205',
+        name: 'Object Oriented Programming Methodology',
+        category: 'ES',
+        credits: 4,
+        scheme: {
+            labTutCA: 50,
+            IA: 0,
+            MSE: 0,
+            prOrProject: 50,
+            theory: 0,
+            total: 100,
+            minEsePercent: 35,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06T201',
+        code: '316U06T201',
+        name: 'Presentation and Communication Skills',
+        category: 'HSS',
+        credits: 2,
+        scheme: {
+            labTutCA: 50,
+            IA: 0,
+            MSE: 0,
+            prOrProject: 0,
+            theory: 0,
+            total: 50,
+            minEsePercent: 0,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06L201',
+        code: '316U06L201',
+        name: 'Program-Specific Science Course Laboratory',
+        category: 'BS',
+        credits: 2,
+        scheme: {
+            labTutCA: 50,
+            IA: 0,
+            MSE: 0,
+            prOrProject: 0,
+            theory: 0,
+            total: 50,
+            minEsePercent: 0,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06L202',
+        code: '316U06L202',
+        name: 'Program-Specific Core Course Laboratory',
+        category: 'ES',
+        credits: 2,
+        scheme: {
+            labTutCA: 50,
+            IA: 0,
+            MSE: 0,
+            prOrProject: 0,
+            theory: 0,
+            total: 50,
+            minEsePercent: 0,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06L203',
+        code: '316U06L203',
+        name: 'Maker Space Laboratory – II',
+        category: 'ES',
+        credits: 4,
+        scheme: {
+            labTutCA: 50,
+            IA: 0,
+            MSE: 0,
+            prOrProject: 50,
+            theory: 0,
+            total: 100,
+            minEsePercent: 35,
+            minTotalPercent: 45,
+        },
+    },
+    {
+        id: '316U06X101',
+        code: '316U06X101',
+        name: 'Sports',
+        category: 'VAC',
+        credits: 2,
+        scheme: {
+            labTutCA: 50,
+            IA: 0,
+            MSE: 0,
+            prOrProject: 0,
+            theory: 0,
+            total: 50,
+            minEsePercent: 0,
+            minTotalPercent: 45,
+        },
+    },
+];
+
+// Placeholder courses for semesters 3-8 (to be filled with actual data)
+const PLACEHOLDER_COURSES: Course[] = [
+    {
+        id: 'PLACEHOLDER',
+        code: 'TBD',
+        name: 'Course data to be added',
+        category: 'BS',
+        credits: 4,
+        scheme: {
+            labTutCA: 0,
+            IA: 20,
+            MSE: 30,
+            prOrProject: 0,
+            theory: 50,
+            total: 100,
+            minEsePercent: 35,
+            minTotalPercent: 45,
+        },
+    },
+];
+
+export const COURSES_BY_SEM: Record<number, Course[]> = {
+    1: SEM_1_COURSES,
+    2: SEM_2_COURSES,
+    3: PLACEHOLDER_COURSES,
+    4: PLACEHOLDER_COURSES,
+    5: PLACEHOLDER_COURSES,
+    6: PLACEHOLDER_COURSES,
+    7: PLACEHOLDER_COURSES,
+    8: PLACEHOLDER_COURSES,
+};
